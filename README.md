@@ -72,3 +72,5 @@ Total repayment is `EMI × n`, and total interest is `total repayment − P`.
 ## Note
 
 This is an estimate for demonstration purposes. Actual lender calculations may differ due to fees, rounding and loan-specific terms.
+
+Live Website: https://loan-emi-calculator-ebon-ten.vercel.app/
